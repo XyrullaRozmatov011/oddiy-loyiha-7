@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    <!-- Sarlavha -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-body text-center">
+        <h2 class="text-primary">Bootstrap uch mavzu</h2>
+        <p class="text-muted mb-0">Alerts, Badge va Breadcrumb komponentlari</p>
+      </div>
+    </div>
+
+    <!-- Alert yaratish bo‘limi -->
+    <div class="card border-primary mb-4">
+      <div class="card-body">
+        <h5 class="text-primary">1. Alert Yaratish</h5>
+        <p>Quyidagi alert turlarini yarating:</p>
+        <div class="bg-info-subtle p-3 rounded mb-3">
+          <strong>Talablar:</strong>
+          <ul class="mb-0">
+            <li>Success alert (yashil)</li>
+            <li>Danger alert (qizil)</li>
+            <li>Warning alert (sariq)</li>
+            <li>Yopiladigan alert</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">Namuna:</div>
+          <div class="card-body">
+            <div class="alert alert-success" role="alert">
+              Bu success alert
+            </div>
+            <div class="alert alert-danger" role="alert">
+              Bu danger alert
+            </div>
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+              Bu yopiladigan alert
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tugma -->
+    <div class="text-center mb-4">
+      <button class="btn btn-success px-4">Kod Yozishni Boshlash</button>
+    </div>
+
+    <!-- Yordam kerakmi -->
+    <div class="card border-primary">
+      <div class="card-body">
+        <div class="row">
+          <div class="col-md-4">
+            <h6 class="text-primary">Yordam Kerakmi?</h6>
+            <p class="mb-1">Bootstrap hujjatlar:</p>
+            <button class="btn btn-outline-primary btn-sm">Alerts</button>
+            <button class="btn btn-outline-primary btn-sm">Badge</button>
+            <button class="btn btn-outline-primary btn-sm">Breadcrumb</button>
+          </div>
+
+          <div class="col-md-4">
+            <p class="mb-1">Ranglar:</p>
+            <span class="badge bg-primary">primary</span>
+            <span class="badge bg-success">success</span>
+            <span class="badge bg-danger">danger</span>
+            <span class="badge bg-warning text-dark">warning</span>
+            <span class="badge bg-info text-dark">info</span>
+          </div>
+
+          <div class="col-md-4">
+            <p class="mb-1">Maslahatlar:</p>
+            <ul class="mb-0">
+              <li>Kodni to‘g‘ri yozganingizni tekshiring</li>
+              <li>Bootstrap CSS ni ulashni unutmang</li>
+              <li>Har bir vazifani alohida faylda qiling</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
